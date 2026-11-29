@@ -148,6 +148,9 @@
 		} );
 		// ESTUDIO: Al enviar el formulario cierra las sugerencias. El signo ?. evita llamar si no hay formulario.
 		EntradaTexto.form?.addEventListener( 'submit', CerrarPanel );
+		Lista.addEventListener('mousedown', function (Evento) {
+            Evento.preventDefault();
+        });
 		Lista.addEventListener( 'click', ( Evento ) => {
 			const OpcionEncontrada = Evento.target.closest( '[role="option"]' );
 			if ( OpcionEncontrada ) {
