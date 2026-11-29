@@ -37,7 +37,7 @@ ProyectoJzing.InterfazUsuario.IniciarAsistente = function () {
     }
 
     if (Enlace) {
-        CargarScript('https://cdn.botpress.cloud/webchat/v3.3/inject.js', function () {
+        CargarScript('https://cdn.botpress.cloud/webchat/v5.0/inject.js', function () {
             const Botpress = window.botpress;
             Botpress.on('webchat:initialized', function () { Inicializado = true; });
             Botpress.on('webchat:ready', function () { Listo = true; EnviarPregunta(); });
