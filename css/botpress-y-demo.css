@@ -42,9 +42,6 @@
    comparador (60) y el boton del asistente (70) quedarian encima del menu movil abierto. */
 body.jz-lock .jz-header { z-index: 95; }
 
-/* Botpress: conservamos el botón flotante propio de JZING. */
-.bpFab { display: none !important; }
-
 /* Los textos para lectores de pantalla (position: absolute) dentro de la tabla del comparador
    escapaban del contenedor con scroll y ensanchaban la pagina en moviles. */
 .jz-compare-scroll { position: relative; }
