@@ -1,0 +1,70 @@
+/* ESTUDIO: Define etiquetas, campos de entrada, selectores y mensajes de validacion. */
+/* Formularios -------------------------------------------------------------------- */
+.jz-field { display: grid; gap: .35rem; margin-bottom: var(--space-4); }
+.jz-field > label, .jz-fieldset legend, .jz-search__label { font-weight: 500; font-size: .92rem; color: var(--c-text); }
+.jz-field--row { grid-template-columns: minmax(0, 1fr) 7.5rem; align-items: center; gap: .5rem; margin-bottom: var(--space-2); }
+.jz-field--row label { overflow-wrap: anywhere; hyphens: auto; }
+.jz-field--row label { font-size: .85rem; font-weight: 400; }
+.jz-req { font-weight: 400; color: var(--c-text-2); font-size: .85em; }
+input[type="text"], input[type="search"], input[type="email"], input[type="number"], input[type="password"], input[type="url"], select, textarea {
+	width: 100%; min-height: 44px; padding: .6rem .8rem;
+	background: var(--c-surface); color: var(--c-text);
+	border: 1.5px solid var(--c-line-strong); border-radius: var(--r-control);
+	transition: border-color var(--t-fast), box-shadow var(--t-fast);
+}
+select { padding-right: 2.2rem; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%234A5270' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .6rem center; background-size: 1.1rem; }
+[data-theme="dark"] select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23C9CEE0' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+.jz-field--row select { width: 100%; min-width: 0; }
+textarea { min-height: 7rem; resize: vertical; line-height: var(--jz-leading); }
+input:hover, select:hover, textarea:hover { border-color: var(--c-text-3); }
+input:focus-visible, select:focus-visible, textarea:focus-visible { border-color: var(--c-primary); }
+[aria-invalid="true"] { border-color: var(--c-error) !important; background-color: var(--c-error-bg) !important; }
+.jz-help { margin: 0; font-size: .82rem; color: var(--c-text-2); }
+.jz-field-error, .jz-form-error { display: flex; gap: .35rem; margin: .2rem 0 0; color: var(--c-error); font-size: .85rem; font-weight: 500; }
+.jz-field-error::before, .jz-form-error::before { content: "Error: "; }
+.jz-counter { margin: 0; font-size: .82rem; color: var(--c-text-2); text-align: right; }
+.jz-counter.is-invalid { color: var(--c-error); font-weight: 600; }
+
+.jz-fieldset { margin: 0 0 var(--space-5); padding: 0; border: 0; min-width: 0; }
+.jz-fieldset legend { padding: 0; margin-bottom: .5rem; }
+.jz-fieldset__hint { margin: -.15rem 0 .6rem; font-size: .82rem; color: var(--c-text-2); }
+.jz-fieldset--compact { margin-bottom: var(--space-4); }
+.jz-fieldset--inline .jz-radio { display: inline-flex; margin-right: var(--space-4); }
+
+.jz-radio, .jz-check { display: flex; align-items: center; gap: .55rem; min-height: 44px; cursor: pointer; }
+.jz-radio input, .jz-check input { width: 1.2rem; height: 1.2rem; accent-color: var(--c-primary); flex-shrink: 0; margin: 0; }
+.jz-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0 var(--space-4); }
+
+/* ESTUDIO: Convierte las opciones del formulario de accesibilidad en tarjetas seleccionables. */
+/* Selector tipo tarjeta (panel de accesibilidad) */
+.jz-choices { display: grid; gap: .5rem; }
+.jz-choices--2 { grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); }
+.jz-choices--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.jz-choices--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.jz-choice { position: relative; display: block; cursor: pointer; }
+.jz-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.jz-choice__box { display: flex; flex-direction: column; justify-content: center; min-height: 48px; padding: .5rem .7rem; border: 1.5px solid var(--c-line-strong); border-radius: var(--r-control); background: var(--c-surface); transition: border-color var(--t-fast), background-color var(--t-fast); }
+.jz-choice__label { font-weight: 500; font-size: .88rem; }
+.jz-choice__hint { font-size: .75rem; color: var(--c-text-2); }
+.jz-choice:hover .jz-choice__box { border-color: var(--c-primary); }
+.jz-choice input:checked + .jz-choice__box { border-color: var(--c-primary); background: var(--c-accent-bg); box-shadow: inset 0 0 0 1px var(--c-primary); }
+.jz-choice input:checked + .jz-choice__box .jz-choice__label::before { content: ""; display: inline-block; width: .4em; height: .75em; border: solid var(--c-primary); border-width: 0 2px 2px 0; transform: rotate(45deg); margin-inline-end: .45em; }
+.jz-choice input:focus-visible + .jz-choice__box { outline: 3px solid var(--c-focus); outline-offset: 2px; box-shadow: 0 0 0 2px var(--c-focus-ring); }
+
+/* ESTUDIO: Da apariencia de interruptor a un checkbox. */
+/* Interruptor */
+.jz-switch { display: flex; align-items: center; gap: .65rem; min-height: 44px; cursor: pointer; font-size: .92rem; }
+.jz-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.jz-switch__track { position: relative; flex-shrink: 0; width: 2.75rem; height: 1.6rem; border-radius: var(--r-pill); background: var(--c-line-strong); transition: background-color var(--t-fast); }
+.jz-switch__track::after { content: ""; position: absolute; top: .2rem; left: .2rem; width: 1.2rem; height: 1.2rem; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .25); transition: transform var(--t-fast) var(--ease); }
+.jz-switch input:checked + .jz-switch__track { background: var(--c-primary); }
+.jz-switch input:checked + .jz-switch__track::after { transform: translateX(1.15rem); }
+.jz-switch input:focus-visible + .jz-switch__track { outline: 3px solid var(--c-focus); outline-offset: 2px; box-shadow: 0 0 0 2px var(--c-focus-ring); }
+
+/* ESTUDIO: Estiliza el control deslizante de tamaño de texto. */
+/* Rango */
+.jz-range { display: flex; align-items: center; gap: .5rem; }
+.jz-range input[type="range"] { flex: 1; min-width: 6rem; accent-color: var(--c-primary); height: 44px; }
+.jz-range__out { min-width: 4.5rem; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.jz-range--wide .jz-range__out { min-width: 11rem; }
+

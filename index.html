@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>JZING - Elige la seccion que encaja contigo</title>
+        <link rel="stylesheet" href="css/estilos-generales.css">
+        <link rel="stylesheet" href="css/accesibilidad.css">
+        <link rel="stylesheet" href="css/base-y-tipografia.css">
+        <link rel="stylesheet" href="css/navegacion-y-distribucion.css">
+        <link rel="stylesheet" href="css/botones-y-etiquetas.css">
+        <link rel="stylesheet" href="css/tarjetas-y-evaluaciones.css">
+        <link rel="stylesheet" href="css/formularios.css">
+        <link rel="stylesheet" href="css/buscador-y-filtros.css">
+        <link rel="stylesheet" href="css/resenas-y-controles.css">
+        <link rel="stylesheet" href="css/estilos-pantallas.css">
+        <link rel="stylesheet" href="css/curso-y-docente.css">
+        <link rel="stylesheet" href="css/comparador.css">
+        <link rel="stylesheet" href="css/resenas-y-resultados.css">
+        <link rel="stylesheet" href="css/botpress-y-demo.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
+    </head>
+    <body>
+        <!-- Encabezado, menú y accesibilidad compartidos -->
+        <template data-archivo="html/encabezado-y-menu.html"></template>
+        <template data-archivo="html/panel-accesibilidad.html"></template>
+        <!-- Aquí se muestra la sección seleccionada -->
+        <main id="contenido" class="jz-main" tabindex="-1">
+        </main>
+        <!-- INICIO -->
+        <template data-archivo="html/inicio.html"></template>
+        <!-- INGRESAR -->
+        <template data-archivo="html/inicio-sesion.html"></template>
+        <!-- REGISTRAR -->
+        <template data-archivo="html/registro.html"></template>
+        <!-- Pie de página compartido -->
+        <template data-archivo="html/pie-pagina.html"></template>
+        <template data-archivo="html/bandeja-comparador.html"></template>
+        <template data-archivo="html/reportar-resena.html"></template>
+        <template data-archivo="html/asistente-y-avisos.html"></template>
+        <!-- Primero los datos; después las funciones y la navegación. -->
+        <script src="js/Datos.js"></script>
+        <script src="js/Utilidades.js"></script>
+        <script src="js/Almacenamiento.js"></script>
+        <script src="js/Catalogo.js"></script>
+        <script src="js/Buscador.js"></script>
+        <script src="js/Validaciones.js"></script>
+        <script src="js/Componentes.js"></script>
+        <script src="js/CursosYDocentes.js"></script>
+        <script src="js/OtrasPantallas.js"></script>
+        <script src="js/MenuYAccesibilidad.js"></script>
+        <script src="js/Interacciones.js"></script>
+        <script src="js/Botpress.js"></script>
+        <script src="js/Usuarios.js"></script>
+        <script src="js/Navegacion.js"></script>
+        <!-- Botpress: pega el enlace de configuracion en data-botpress. -->
+        <script src="js/App.js" data-botpress=""></script>
+    </body>
+</html>

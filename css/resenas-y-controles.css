@@ -1,0 +1,90 @@
+/* ESTUDIO: Presenta puntuaciones, comentarios y acciones de reseñas. */
+/* Reseñas ---------------------------------------------------------------------------- */
+.jz-reviews { display: grid; gap: var(--space-4); }
+.jz-review { padding: var(--space-4); border: 1px solid var(--c-line); border-radius: var(--r-control); background: var(--c-surface-2); }
+.jz-review__head { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: space-between; align-items: center; margin-bottom: var(--space-2); }
+.jz-review__badges { display: flex; flex-wrap: wrap; gap: .35rem; }
+.jz-review__author { margin: 0; font-size: .8rem; color: var(--c-text-2); }
+.jz-review__text p { margin: 0 0 var(--space-3); font-size: .98rem; }
+
+.jz-review__dims { display: flex; flex-wrap: wrap; gap: .35rem .9rem; font-size: .8rem; color: var(--c-text-2); margin-bottom: var(--space-2) !important; }
+.jz-review__dims strong { color: var(--c-text); }
+.jz-review__facts { display: flex; flex-wrap: wrap; gap: .2rem 1rem; font-size: .8rem; color: var(--c-text-2); margin-bottom: var(--space-2); }
+.jz-review__actions { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding-top: var(--space-2); border-top: 1px solid var(--c-line); }
+.jz-review__count { display: inline-flex; gap: .35rem; align-items: center; font-size: .85rem; color: var(--c-text-2); }
+
+/* ESTUDIO: Estilos del elemento dialog y su fondo. */
+/* Dialogo nativo -------------------------------------------------------------------- */
+.jz-dialog { width: min(32rem, calc(100vw - 2rem)); padding: 0; border: 0; border-radius: var(--r-panel); background: var(--c-surface); color: var(--c-text); box-shadow: var(--shadow-3); }
+.jz-dialog::backdrop { background: rgb(14 19 37 / .6); }
+.jz-dialog__form { padding: var(--space-5); }
+.jz-dialog__title { font-size: 1.2rem; }
+.jz-dialog__actions { display: flex; justify-content: flex-end; gap: .5rem; margin-top: var(--space-4); }
+
+/* ESTUDIO: Posiciona y diseña el panel de opciones de lectura. */
+/* Panel de accesibilidad -------------------------------------------------------------- */
+.jz-a11y { position: fixed; inset: 0; z-index: 100; }
+.jz-a11y__backdrop { position: absolute; inset: 0; background: rgb(14 19 37 / .55); opacity: 0; transition: opacity var(--t-med); }
+.jz-a11y__panel { position: absolute; top: 0; right: 0; bottom: 0; width: min(27rem, 100vw); padding: var(--space-5); overflow-y: auto; overscroll-behavior: contain; background: var(--c-surface); color: var(--c-text); box-shadow: var(--shadow-3); transform: translateX(100%); transition: transform var(--t-med) var(--ease); }
+.jz-a11y.is-open .jz-a11y__backdrop { opacity: 1; }
+.jz-a11y.is-open .jz-a11y__panel { transform: translateX(0); }
+.jz-a11y__head { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
+.jz-a11y__title { display: flex; align-items: center; gap: .5rem; font-size: 1.2rem; margin: 0; }
+.jz-a11y__desc { color: var(--c-text-2); font-size: .9rem; margin: var(--space-2) 0 var(--space-5); }
+.jz-a11y__actions { display: flex; gap: .5rem; justify-content: flex-end; position: sticky; bottom: calc(-1 * var(--space-5)); padding: var(--space-3) 0; background: var(--c-surface); border-top: 1px solid var(--c-line); }
+.jz-a11y__note { margin-top: var(--space-4); font-size: .8rem; color: var(--c-text-2); }
+
+/* ESTUDIO: Posiciona los mensajes temporales generados en js de cada funcionalidad. */
+/* Avisos emergentes (toasts) */
+.jz-toasts { position: fixed; left: 50%; bottom: 1.25rem; z-index: 120; display: grid; gap: .5rem; width: min(30rem, calc(100vw - 2rem)); transform: translateX(-50%); pointer-events: none; }
+body.has-compare-tray .jz-toasts { bottom: 6.5rem; }
+.jz-toast { display: flex; gap: .65rem; align-items: flex-start; padding: .85rem 1rem; border-radius: var(--r-control); background: var(--jz-tinta); color: #fff; box-shadow: var(--shadow-3); pointer-events: auto; animation: jz-toast-in var(--t-med) var(--ease); }
+.jz-toast--error { background: var(--jz-error); }
+.jz-toast--success { background: var(--jz-exito); }
+.jz-toast p { margin: 0; flex: 1; }
+.jz-toast button { flex-shrink: 0; padding: .25rem .5rem; min-height: 32px; border: 1px solid rgb(255 255 255 / .6); border-radius: 6px; background: transparent; color: #fff; font-size: .85rem; }
+/* ESTUDIO: Secuencia de animacion reutilizada por la propiedad animation. */
+@keyframes jz-toast-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* ESTUDIO: Posiciona la bandeja inferior de opciones seleccionadas. */
+/* Bandeja del comparador (mockup W-06) -------------------------------------------------- */
+.jz-compare-tray { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; padding: .65rem 0 calc(.65rem + env(safe-area-inset-bottom)); background: var(--jz-tinta); color: #fff; box-shadow: 0 -8px 24px rgb(0 0 0 / .18); }
+.jz-compare-tray__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); flex-wrap: wrap; padding-right: 5.5rem; }
+.jz-compare-tray__title { margin: 0; font-weight: 600; }
+.jz-compare-tray__items { margin: 0; font-size: .82rem; color: var(--jz-claro-sobre-tinta); }
+.jz-compare-tray__actions { display: flex; gap: .5rem; }
+.jz-compare-tray .jz-btn--primary { background: var(--jz-resaltador); color: var(--jz-tinta); font-weight: 600; }
+.jz-compare-tray .jz-btn--primary:hover { background: #ffe37a; }
+.jz-compare-tray .jz-btn--tertiary { color: #fff; }
+
+/* ESTUDIO: Posiciona el acceso al asistente. */
+/* Boton flotante de JZING Assistant ---------------------------------------------------- */
+.jz-assistant-fab {
+	position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 70;
+	display: inline-flex; align-items: center; gap: .5rem;
+	min-height: 56px; padding: .8rem 1.15rem;
+	border: 0; border-radius: var(--r-pill);
+	background: var(--jz-azul); color: #fff; font-weight: 600;
+	box-shadow: 0 10px 30px rgb(42 68 200 / .35), inset 0 -3px 0 var(--jz-resaltador);
+	transition: transform var(--t-fast), background-color var(--t-fast);
+}
+.jz-assistant-fab:hover { background: var(--jz-azul-700); transform: translateY(-2px); }
+.jz-assistant-fab[aria-expanded="true"] { background: var(--jz-tinta); }
+.jz-assistant-fab .jz-icon { width: 1.4rem; height: 1.4rem; }
+body.has-compare-tray .jz-assistant-fab { bottom: calc(5.25rem + env(safe-area-inset-bottom)); }
+/* ESTUDIO: Esta consulta adapta el estilo a la condicion indicada por @media. */
+@media (max-width: 39.99em) {
+	.jz-assistant-fab { width: 56px; height: 56px; padding: 0; justify-content: center; }
+	.jz-assistant-fab__text { display: none; }
+	.jz-compare-tray__inner { padding-right: 0; }
+	body.has-compare-tray .jz-assistant-fab { bottom: calc(8.5rem + env(safe-area-inset-bottom)); }
+}
+
+/* ESTUDIO: Tarjeta de acceso centrada y adaptable a pantallas pequeñas. */
+.jz-acceso { max-width: 28rem; margin-inline: auto; }
+.jz-acceso__nota { margin-top: 1rem; }
+.jz-acceso__cuentas { font-size: .875rem; margin-top: .8rem; overflow-wrap: anywhere; }
+.jz-acceso__cuentas summary { cursor: pointer; color: var(--c-link); }
+.jz-acceso__cuentas p { margin-block: .45rem; }
+
+

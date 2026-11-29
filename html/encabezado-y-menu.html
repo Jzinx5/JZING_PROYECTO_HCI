@@ -1,0 +1,47 @@
+<a class="jz-skip" href="#contenido">Saltar al contenido</a>
+<header class="jz-header">
+    <div class="jz-container jz-header__inner">
+        <a class="jz-brand" href="#/">
+        <span class="jz-brand__mark" aria-hidden="true">JZ</span>
+        <span class="jz-brand__name">JZING</span>
+        <span class="screen-reader-text">- ir al inicio</span>
+        </a>
+        <nav class="jz-nav jz-nav--desktop" aria-label="Principal">
+            <ul class="jz-nav__list" id="jz-menu-primary">
+                <li class="menu-item"><a href="#/" data-nav="">Inicio</a></li>
+                <li class="menu-item"><a href="#/cursos" data-nav="cursos">Cursos</a></li>
+                <li class="menu-item"><a href="#/docentes" data-nav="docentes">Docentes</a></li>
+                <li class="menu-item"><a href="#/comparar" data-nav="comparar">Comparar</a></li>
+                <li class="menu-item"><a href="#/publicar-resena" data-nav="publicar-resena">Publicar reseña</a></li>
+            </ul>
+        </nav>
+        <div class="jz-header__actions">
+            <a class="jz-icon-btn" href="#/buscar"><span data-icon="search"></span><span class="screen-reader-text">Buscar cursos y docentes</span></a>
+            <button type="button" class="jz-btn jz-btn--ghost jz-btn--sm jz-a11y-trigger" data-a11y-open aria-controls="jz-a11y-panel" aria-expanded="false"><span data-icon="a11y"></span><span class="jz-a11y-trigger__text">Accesibilidad</span></button>
+            <div class="jz-header__account" data-account></div>
+            <button type="button" class="jz-menu-toggle" aria-expanded="false" aria-controls="jz-mobile-menu" data-menu-toggle><span data-icon="menu" data-icon-class="jz-menu-toggle__open"></span><span class="jz-menu-toggle__text">Menu</span></button>
+        </div>
+    </div>
+    <div class="jz-mobile-menu" id="jz-mobile-menu" data-mobile-menu hidden>
+        <div class="jz-mobile-menu__backdrop" data-menu-close></div>
+        <div class="jz-mobile-menu__panel" role="dialog" aria-modal="true" aria-labelledby="jz-mobile-menu-title">
+            <div class="jz-mobile-menu__head">
+                <p class="jz-mobile-menu__title" id="jz-mobile-menu-title">Menu</p>
+                <button type="button" class="jz-icon-btn" data-menu-close><span data-icon="close"></span><span class="screen-reader-text">Cerrar menu</span></button>
+            </div>
+            <nav class="jz-nav jz-nav--mobile" aria-label="Principal (movil)">
+                <ul class="jz-nav__list" id="jz-menu-primary-mobile">
+                    <li class="menu-item"><a href="#/" data-nav="">Inicio</a></li>
+                    <li class="menu-item"><a href="#/cursos" data-nav="cursos">Cursos</a></li>
+                    <li class="menu-item"><a href="#/docentes" data-nav="docentes">Docentes</a></li>
+                    <li class="menu-item"><a href="#/comparar" data-nav="comparar">Comparar</a></li>
+                    <li class="menu-item"><a href="#/publicar-resena" data-nav="publicar-resena">Publicar reseña</a></li>
+                </ul>
+            </nav>
+            <div class="jz-mobile-menu__extra">
+                <button type="button" class="jz-btn jz-btn--secondary jz-btn--block" data-a11y-open aria-controls="jz-a11y-panel" aria-expanded="false"><span data-icon="a11y"></span><span>Opciones de accesibilidad</span></button>
+                <div class="jz-mobile-menu__account" data-account></div>
+            </div>
+        </div>
+    </div>
+</header>

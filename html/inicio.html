@@ -1,0 +1,203 @@
+<template id="pantalla-inicio">
+    <section class="jz-hero" aria-labelledby="jz-hero-title">
+        <div class="jz-container jz-hero__grid">
+            <div class="jz-hero__copy">
+                <p class="jz-kicker"><span class="jz-highlight">Ingenieria - Ciclo 2026-20</span></p>
+                <h1 id="jz-hero-title" class="jz-hero__title">Elige la seccion que encaja con tu forma de aprender y con tu horario</h1>
+                <p class="jz-hero__text">Compara docentes, carga de trabajo y experiencias de otros estudiantes antes de matricularte. Sin rankings: tu decides con informacion por dimensiones.</p>
+                <form class="jz-search jz-search--lg" role="search" data-search data-search-type="todo" data-route-form="buscar">
+                    <label class="jz-search__label" for="jz-hero-search">Que curso o docente buscas?</label>
+                    <div class="jz-search__field"><span data-icon="search" data-icon-class="jz-search__icon"></span>
+                        <input type="search" id="jz-hero-search" name="q" value="" placeholder="Curso, codigo o docente. Ej.: Base de Datos" autocomplete="off" spellcheck="false" maxlength="120" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="jz-hero-search-list" aria-describedby="jz-hero-search-status" data-search-input>
+                        <button type="submit" class="jz-btn jz-btn--primary jz-search__submit"><span>Buscar</span></button>
+                    </div>
+                    <p class="jz-search__status" id="jz-hero-search-status" aria-live="polite" data-search-status></p>
+                    <div class="jz-search__panel" data-search-panel hidden>
+                        <p class="jz-search__interp" data-search-interp></p>
+                        <ul class="jz-search__list" id="jz-hero-search-list" role="listbox" aria-label="Sugerencias" data-search-list></ul><a class="jz-search__all" href="#/buscar" data-search-all>Ver todos los resultados</a></div>
+                </form>
+                <div class="jz-hero__actions">
+                    <a class="jz-btn jz-btn--primary" href="#/cursos"><span data-icon="book"></span><span>Explorar cursos</span></a>
+                    <a class="jz-btn jz-btn--secondary" href="#/docentes"><span data-icon="users"></span><span>Ver docentes</span></a>
+                    <a class="jz-btn jz-btn--tertiary" href="#/inicio/como-funciona">Ver como funciona</a>
+                </div>
+                <ul class="jz-hero__trust" role="list">
+                    <li><span data-icon="check"></span>Sin rankings de "mejores" docentes</li>
+                    <li><span data-icon="check"></span>Reseñas anonimas y moderadas</li>
+                </ul>
+            </div>
+            <aside class="jz-hero__card jz-card jz-card--raised" aria-labelledby="jz-example-title">
+                <div class="jz-card__top"><span class="jz-chip jz-chip--accent">Seccion 2A</span><span class="jz-badge jz-badge--demo"><span data-icon="info"></span><span>Datos de ejemplo</span></span></div>
+                <h2 class="jz-card__title" id="jz-example-title">Asi se ve una huella de enseñanza</h2>
+                <p class="jz-card__sub">Toca una dimension para ver que significa.</p>
+                <ul class="jz-huella" role="list" id="jz-example-huella">
+                    <li class="jz-huella__row" data-dim="claridad"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-claridad"><span>Claridad al explicar</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:60%"></span></span><span class="jz-huella__value"><strong class="jz-num">4,6</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-claridad" hidden>Que tan comprensibles resultan las explicaciones, ejemplos y la secuencia de los temas.<span class="jz-huella__scale">1 = Poco claro - 5 = Muy claro</span></p></li>
+                    <li class="jz-huella__row" data-dim="justicia"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-justicia"><span>Justicia al calificar</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:10%"></span></span><span class="jz-huella__value"><strong class="jz-num">4,1</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-justicia" hidden>Si las evaluaciones corresponden a lo enseñado y los criterios de calificacion son claros y consistentes.<span class="jz-huella__scale">1 = Poco consistente - 5 = Muy consistente</span></p></li>
+                    <li class="jz-huella__row" data-dim="flexibilidad"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-flexibilidad"><span>Flexibilidad</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:20%"></span><span class="jz-seg" style="--fill:0%"></span></span><span class="jz-huella__value"><strong class="jz-num">3,2</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-flexibilidad" hidden>Disposicion para atender situaciones particulares: plazos, consultas y adaptacion del ritmo.<span class="jz-huella__scale">1 = Poco flexible - 5 = Muy flexible</span></p></li>
+                    <li class="jz-huella__row" data-dim="carga"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-carga"><span>Carga de trabajo</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:60%"></span><span class="jz-seg" style="--fill:0%"></span></span><span class="jz-huella__value"><strong class="jz-num">3,6</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-carga" hidden>Cantidad de trabajo fuera de clase. Un valor alto indica MAS carga; no es mejor ni peor, depende de tu disponibilidad.<span class="jz-huella__scale">1 = Carga ligera - 5 = Carga alta</span></p></li>
+                    <li class="jz-huella__row" data-dim="practica"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-practica"><span>Enfoque practico</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:40%"></span></span><span class="jz-huella__value"><strong class="jz-num">4,4</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-practica" hidden>Cuanto se aplican los contenidos con ejercicios, casos, laboratorios o programacion en clase.<span class="jz-huella__scale">1 = Mas teorico - 5 = Muy practico</span></p></li>
+                    <li class="jz-huella__row" data-dim="dinamismo"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-dinamismo"><span>Dinamismo</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:80%"></span><span class="jz-seg" style="--fill:0%"></span></span><span class="jz-huella__value"><strong class="jz-num">3,8</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-dinamismo" hidden>Variedad de actividades y participacion durante la clase.<span class="jz-huella__scale">1 = Poco dinamico - 5 = Muy dinamico</span></p></li>
+                    <li class="jz-huella__row" data-dim="retroalimentacion"><span class="jz-huella__label"><button type="button" class="jz-huella__info" aria-expanded="false" aria-controls="jz-example-huella-desc-retroalimentacion"><span>Retroalimentacion</span><span data-icon="info"></span><span class="screen-reader-text">que significa?</span></button></span><span class="jz-huella__bar" aria-hidden="true"><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:100%"></span><span class="jz-seg" style="--fill:20%"></span></span><span class="jz-huella__value"><strong class="jz-num">4,2</strong><span class="screen-reader-text"> de 5</span><small class="jz-huella__count">38 reseñas</small></span>
+                        <p class="jz-huella__desc" id="jz-example-huella-desc-retroalimentacion" hidden>Frecuencia y utilidad de los comentarios sobre trabajos y evaluaciones.<span class="jz-huella__scale">1 = Escasa - 5 = Frecuente y util</span></p></li>
+                </ul>
+                <p class="jz-card__caption">Valores del 1 al 5. En carga de trabajo, un valor alto significa mas carga.</p>
+            </aside>
+        </div>
+    </section>
+    <section class="jz-band" aria-label="JZING en numeros">
+        <div class="jz-container">
+            <ul class="jz-band__stats" role="list">
+                <li><strong class="jz-num" id="total-docentes">8</strong><span>docentes</span></li>
+                <li><strong class="jz-num" id="total-cursos">10</strong><span>cursos</span></li>
+                <li><strong class="jz-num" id="total-resenas">191</strong><span>reseñas publicadas</span></li>
+                <li><strong class="jz-num">7</strong><span>dimensiones</span></li>
+            </ul>
+        </div>
+    </section>
+    <section class="jz-section" id="como-funciona" aria-labelledby="jz-how-title" tabindex="-1">
+        <div class="jz-container">
+            <p class="jz-eyebrow">Como funciona</p>
+            <h2 class="jz-section__title" id="jz-how-title">De la busqueda a una decision informada</h2>
+            <ol class="jz-steps" role="list">
+                <li class="jz-step"><span class="jz-step__num" aria-hidden="true">01</span><span data-icon="search"></span>
+                    <h3>Busca tu curso</h3>
+                    <p>Escribe o dicta el nombre, el codigo o el docente. Veras las secciones del ciclo.</p></li>
+                <li class="jz-step"><span class="jz-step__num" aria-hidden="true">02</span><span data-icon="layers"></span>
+                    <h3>Revisa la huella</h3>
+                    <p>Siete dimensiones de enseñanza, como evalua y su confiabilidad segun las reseñas.</p></li>
+                <li class="jz-step"><span class="jz-step__num" aria-hidden="true">03</span><span data-icon="columns"></span>
+                    <h3>Compara secciones</h3>
+                    <p>Pon dos o tres secciones lado a lado y mira donde se diferencian mas.</p></li>
+                <li class="jz-step"><span class="jz-step__num" aria-hidden="true">04</span><span data-icon="chat"></span>
+                    <h3>Comparte tu experiencia</h3>
+                    <p>Al terminar el ciclo, deja una reseña por dimensiones para ayudar a otros.</p></li>
+            </ol>
+        </div>
+    </section>
+    <section class="jz-section jz-section--alt" id="dimensiones" aria-labelledby="jz-dims-title" tabindex="-1">
+        <div class="jz-container jz-split-section">
+            <div>
+                <p class="jz-eyebrow">Siete dimensiones</p>
+                <h2 class="jz-section__title" id="jz-dims-title">Una huella de enseñanza, no una sola nota</h2>
+                <p class="jz-lead">Un puntaje unico no te dice si un docente explica con claridad o si su ritmo encaja contigo. Por eso cada evaluacion se separa en dimensiones y siempre ves cuantas reseñas la respaldan.</p></div>
+            <dl class="jz-dims-list">
+                <div class="jz-dims-list__item"><dt>Claridad al explicar</dt><dd>Que tan comprensibles resultan las explicaciones, ejemplos y la secuencia de los temas.</dd></div>
+                <div class="jz-dims-list__item"><dt>Justicia al calificar</dt><dd>Si las evaluaciones corresponden a lo enseñado y los criterios de calificacion son claros y consistentes.</dd></div>
+                <div class="jz-dims-list__item"><dt>Flexibilidad</dt><dd>Disposicion para atender situaciones particulares: plazos, consultas y adaptacion del ritmo.</dd></div>
+                <div class="jz-dims-list__item"><dt>Carga de trabajo</dt><dd>Cantidad de trabajo fuera de clase. Un valor alto indica MAS carga; no es mejor ni peor, depende de tu disponibilidad.</dd></div>
+                <div class="jz-dims-list__item"><dt>Enfoque practico</dt><dd>Cuanto se aplican los contenidos con ejercicios, casos, laboratorios o programacion en clase.</dd></div>
+                <div class="jz-dims-list__item"><dt>Dinamismo</dt><dd>Variedad de actividades y participacion durante la clase.</dd></div>
+                <div class="jz-dims-list__item"><dt>Retroalimentacion</dt><dd>Frecuencia y utilidad de los comentarios sobre trabajos y evaluaciones.</dd></div></dl>
+        </div>
+    </section>
+    <section class="jz-section" aria-labelledby="jz-trust-title">
+        <div class="jz-container">
+            <p class="jz-eyebrow">Reseñas responsables</p>
+            <h2 class="jz-section__title" id="jz-trust-title">Opiniones utiles, cuidando a estudiantes y docentes</h2>
+            <ol class="jz-trust" role="list">
+                <li><span data-icon="user"></span>
+                    <div>
+                        <h3>Cuenta registrada</h3>
+                        <p>Para reseñar necesitas iniciar sesion. Una reseña por curso y ciclo.</p></div>
+                </li>
+                <li><span data-icon="shield"></span>
+                    <div>
+                        <h3>Tu nombre no se muestra</h3>
+                        <p>El publico solo ve la carrera y el ciclo que decidas indicar.</p></div>
+                </li>
+                <li><span data-icon="flag"></span>
+                    <div>
+                        <h3>Moderacion</h3>
+                        <p>Las reseñas se revisan antes de publicarse y cualquiera puede reportar una reseña inapropiada.</p></div>
+                </li>
+            </ol>
+            <p class="jz-muted jz-trust__note">Importante: JZING no esta integrado con los sistemas de la UPC, por lo que no puede certificar que el autor llevo el curso. <a href="#/inicio/preguntas">Mi nombre sera visible?</a></p>
+        </div>
+    </section>
+    <section class="jz-section jz-section--alt" aria-labelledby="jz-quick-title">
+        <div class="jz-container">
+            <div class="jz-section__head">
+                <div>
+                    <p class="jz-eyebrow">Empieza a explorar</p>
+                    <h2 class="jz-section__title" id="jz-quick-title">Cursos y docentes</h2></div><a class="jz-link-arrow" href="#/cursos">Ver todos los cursos<span data-icon="arrow"></span></a></div>
+            <div class="jz-grid jz-grid--3" id="cursos-inicio"></div>
+            <div class="jz-section__head jz-section__head--spaced">
+                <h3 class="jz-subtitle">Algunos docentes</h3><a class="jz-link-arrow" href="#/docentes">Ver todos los docentes<span data-icon="arrow"></span></a></div>
+            <div class="jz-grid jz-grid--3" id="docentes-inicio"></div>
+        </div>
+    </section>
+    <section class="jz-section" id="preguntas" aria-labelledby="jz-faq-title" tabindex="-1">
+        <div class="jz-container jz-container--narrow">
+            <p class="jz-eyebrow">Preguntas frecuentes</p>
+            <h2 class="jz-section__title" id="jz-faq-title">Resolvemos tus dudas</h2>
+            <h3 class="jz-faq__group">Privacidad</h3>
+            <div class="jz-faq">
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Mi nombre sera visible?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>No. Las reseñas publicas muestran solo la carrera y el ciclo que indiques (puedes omitirlos). Tu identidad solo la ve el equipo de moderacion para atender reportes.</p></div>
+                </details>
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Que guardan mis preferencias de accesibilidad?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>Solo ajustes visuales (tema, tamaño de letra, espaciado, tipografia), guardados en tu navegador. No se envian al servidor.</p></div>
+                </details>
+            </div>
+            <h3 class="jz-faq__group">Evaluaciones</h3>
+            <div class="jz-faq">
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Como se calcula la huella de enseñanza?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>Cada dimension es el promedio de las reseñas publicadas, en escala del 1 al 5. Si una dimension tiene menos de 3 reseñas, mostramos "Datos insuficientes" en lugar de un numero.</p></div>
+                </details>
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Que significa la confiabilidad?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>Indica cuantas reseñas recientes respaldan la evaluacion: alta con 20 o mas de los dos ultimos ciclos, media de 8 a 19 y baja con menos de 8.</p></div>
+                </details>
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Por que no hay un ranking de mejores docentes?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>Porque el docente ideal depende de cada estudiante: su horario, su ritmo y su forma de aprender. JZING muestra informacion por dimensiones para que tu decidas.</p></div>
+                </details>
+            </div>
+            <h3 class="jz-faq__group">Uso</h3>
+            <div class="jz-faq">
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>JZING reemplaza la matricula oficial?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>No. JZING es un proyecto academico independiente y no es un servicio oficial de la UPC. La matricula se realiza en el sistema oficial de la universidad.</p></div>
+                </details>
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Como comparo secciones?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>En la ficha de un curso, pulsa Comparar en dos o tres secciones y luego Comparar ahora. Puedes mostrar solo las diferencias y compartir el enlace.</p></div>
+                </details>
+                <details class="jz-faq__item" name="jz-faq" data-faq>
+                    <summary class="jz-faq__q"><span>Que hago si una reseña es ofensiva?</span><span data-icon="chevron"></span></summary>
+                    <div class="jz-faq__a">
+                        <p>Usa el boton Reportar de la reseña y elige el motivo. Con tres reportes, la reseña se oculta hasta que moderacion la revise.</p></div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="jz-section jz-cta" aria-labelledby="jz-cta-title">
+        <div class="jz-container jz-cta__inner">
+            <div>
+                <h2 class="jz-cta__title" id="jz-cta-title">Tienes dudas? Preguntale a JZING Assistant</h2>
+                <p>Busca docentes de un curso, pregunta que cursos dicta un profesor o como interpretar una evaluacion.</p>
+                <p class="jz-cta__sim"><span class="jz-badge jz-badge--sim" title="El asistente utiliza Botpress cuando se configura su enlace."><span data-icon="chat"></span><span>Asistente Botpress</span></span></p></div>
+            <div class="jz-cta__actions">
+                <button type="button" class="jz-btn jz-btn--highlight" data-assistant-ask=""><span data-icon="chat"></span><span>Abrir el asistente</span></button>
+                <button type="button" class="jz-chip jz-chip--button" data-assistant-ask="Busca docentes de Base de Datos">Busca docentes de Base de Datos</button>
+                <button type="button" class="jz-chip jz-chip--button" data-assistant-ask="Como interpreto las evaluaciones?">Como interpreto las evaluaciones?</button>
+            </div>
+        </div>
+    </section>
+</template>

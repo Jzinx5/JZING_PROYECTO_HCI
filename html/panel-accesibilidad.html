@@ -1,0 +1,44 @@
+<div class="jz-a11y" id="jz-a11y-panel" data-a11y-panel hidden>
+    <div class="jz-a11y__backdrop" data-a11y-close></div>
+    <section class="jz-a11y__panel" role="dialog" aria-modal="true" aria-labelledby="jz-a11y-title" aria-describedby="jz-a11y-desc" tabindex="-1">
+        <header class="jz-a11y__head">
+            <h2 class="jz-a11y__title" id="jz-a11y-title"><span data-icon="a11y"></span> Accesibilidad y lectura</h2>
+            <button type="button" class="jz-icon-btn" data-a11y-close><span data-icon="close"></span><span class="screen-reader-text">Cerrar panel de accesibilidad</span></button>
+        </header>
+        <p class="jz-a11y__desc" id="jz-a11y-desc">Combina las opciones que te resulten mas comodas. Se guardan solo en este navegador.</p>
+        <form class="jz-a11y__form" data-a11y-form>
+            <fieldset class="jz-fieldset"><legend>Contraste y colores</legend>
+                <div class="jz-choices jz-choices--3"><label class="jz-choice" for="jz-a11y-theme-light"><input type="radio" id="jz-a11y-theme-light" name="theme" value="light"><span class="jz-choice__box"><span class="jz-choice__label">Claro</span></span></label><label class="jz-choice" for="jz-a11y-theme-dark"><input type="radio" id="jz-a11y-theme-dark" name="theme" value="dark"><span class="jz-choice__box"><span class="jz-choice__label">Oscuro</span></span></label><label class="jz-choice" for="jz-a11y-theme-contrast"><input type="radio" id="jz-a11y-theme-contrast" name="theme" value="contrast"><span class="jz-choice__box"><span class="jz-choice__label">Alto contraste</span></span></label></div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Fondo de lectura</legend>
+                <p class="jz-fieldset__hint">Un fondo tenue puede reducir el brillo. No hay un color que sirva para todas las personas: prueba cual te acomoda. Se aplica con el tema claro.</p>
+                <div class="jz-choices jz-choices--4"><label class="jz-choice" for="jz-a11y-tint-none"><input type="radio" id="jz-a11y-tint-none" name="tint" value="none"><span class="jz-choice__box"><span class="jz-choice__label">Blanco</span></span></label><label class="jz-choice" for="jz-a11y-tint-cream"><input type="radio" id="jz-a11y-tint-cream" name="tint" value="cream"><span class="jz-choice__box"><span class="jz-choice__label">Crema</span></span></label><label class="jz-choice" for="jz-a11y-tint-blue"><input type="radio" id="jz-a11y-tint-blue" name="tint" value="blue"><span class="jz-choice__box"><span class="jz-choice__label">Azul suave</span></span></label><label class="jz-choice" for="jz-a11y-tint-gray"><input type="radio" id="jz-a11y-tint-gray" name="tint" value="gray"><span class="jz-choice__box"><span class="jz-choice__label">Gris calido</span></span></label></div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Tamaño del texto</legend>
+                <div class="jz-range">
+                    <button type="button" class="jz-icon-btn jz-icon-btn--bordered" data-scale-step="-1"><span data-icon="minus"></span><span class="screen-reader-text">Reducir texto</span></button>
+                    <label class="screen-reader-text" for="jz-a11y-scale">Tamaño del texto</label>
+                    <input type="range" id="jz-a11y-scale" name="scale" min="0" max="4" step="1" value="1" aria-describedby="jz-a11y-scale-out">
+                    <button type="button" class="jz-icon-btn jz-icon-btn--bordered" data-scale-step="1"><span data-icon="plus"></span><span class="screen-reader-text">Aumentar texto</span></button>
+                    <output id="jz-a11y-scale-out" for="jz-a11y-scale" class="jz-range__out">100 %</output>
+                </div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Espaciado entre letras y palabras</legend>
+                <div class="jz-choices jz-choices--3"><label class="jz-choice" for="jz-a11y-tracking-normal"><input type="radio" id="jz-a11y-tracking-normal" name="tracking" value="normal"><span class="jz-choice__box"><span class="jz-choice__label">Normal</span></span></label><label class="jz-choice" for="jz-a11y-tracking-wide"><input type="radio" id="jz-a11y-tracking-wide" name="tracking" value="wide"><span class="jz-choice__box"><span class="jz-choice__label">Amplio</span></span></label><label class="jz-choice" for="jz-a11y-tracking-wider"><input type="radio" id="jz-a11y-tracking-wider" name="tracking" value="wider"><span class="jz-choice__box"><span class="jz-choice__label">Muy amplio</span></span></label></div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Interlineado</legend>
+                <div class="jz-choices jz-choices--3"><label class="jz-choice" for="jz-a11y-leading-normal"><input type="radio" id="jz-a11y-leading-normal" name="leading" value="normal"><span class="jz-choice__box"><span class="jz-choice__label">Normal</span><span class="jz-choice__hint">1,5</span></span></label><label class="jz-choice" for="jz-a11y-leading-relaxed"><input type="radio" id="jz-a11y-leading-relaxed" name="leading" value="relaxed"><span class="jz-choice__box"><span class="jz-choice__label">Amplio</span><span class="jz-choice__hint">1,8</span></span></label><label class="jz-choice" for="jz-a11y-leading-loose"><input type="radio" id="jz-a11y-leading-loose" name="leading" value="loose"><span class="jz-choice__box"><span class="jz-choice__label">Muy amplio</span><span class="jz-choice__hint">2,0</span></span></label></div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Tipografia</legend>
+                <div class="jz-choices jz-choices--2"><label class="jz-choice" for="jz-a11y-font-poppins"><input type="radio" id="jz-a11y-font-poppins" name="font" value="poppins"><span class="jz-choice__box"><span class="jz-choice__label">Poppins</span><span class="jz-choice__hint">Predeterminada</span></span></label><label class="jz-choice" for="jz-a11y-font-atkinson"><input type="radio" id="jz-a11y-font-atkinson" name="font" value="atkinson"><span class="jz-choice__box"><span class="jz-choice__label">Atkinson Hyperlegible</span><span class="jz-choice__hint">Letras muy diferenciadas</span></span></label><label class="jz-choice" for="jz-a11y-font-lexend"><input type="radio" id="jz-a11y-font-lexend" name="font" value="lexend"><span class="jz-choice__box"><span class="jz-choice__label">Lexend</span><span class="jz-choice__hint">Formas amplias</span></span></label><label class="jz-choice" for="jz-a11y-font-system"><input type="radio" id="jz-a11y-font-system" name="font" value="system"><span class="jz-choice__box"><span class="jz-choice__label">Verdana</span><span class="jz-choice__hint">Del sistema, sin descarga</span></span></label></div>
+            </fieldset>
+            <fieldset class="jz-fieldset"><legend>Otras opciones</legend>
+                <label class="jz-switch" for="jz-a11y-links"><input type="checkbox" id="jz-a11y-links" name="links" value="underline" role="switch"><span class="jz-switch__track" aria-hidden="true"></span><span>Subrayar todos los enlaces</span></label>
+                <label class="jz-switch" for="jz-a11y-motion"><input type="checkbox" id="jz-a11y-motion" name="motion" value="reduce" role="switch"><span class="jz-switch__track" aria-hidden="true"></span><span>Reducir animaciones</span></label>
+            </fieldset>
+            <div class="jz-a11y__actions"><button type="button" class="jz-btn jz-btn--secondary" data-a11y-reset>Restablecer</button><button type="button" class="jz-btn jz-btn--primary" data-a11y-close>Listo</button></div>
+            <p class="jz-a11y__note">Estas opciones no son un tratamiento para la dislexia ni para otras condiciones; solo ajustan la presentacion. <a href="#/accesibilidad" data-a11y-close>Declaracion de accesibilidad</a></p>
+            <p class="screen-reader-text" role="status" aria-live="polite" data-a11y-status></p>
+        </form>
+    </section>
+</div>

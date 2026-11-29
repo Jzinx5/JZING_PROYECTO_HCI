@@ -1,0 +1,50 @@
+/* ===== CHATBOT-Y-DEMO ===== */
+/* GUIA DE ESTUDIO JZING
+ * selector { propiedad: valor; } es la estructura de una regla CSS.
+ * .clase selecciona una clase HTML; #id selecciona un identificador.
+ * [atributo] selecciona elementos por atributo; :hover indica puntero encima.
+ * display flex distribuye en un eje; display grid organiza filas y columnas.
+ * margin es espacio exterior; padding es espacio interior; gap separa elementos.
+ * width y height controlan tamaño; rem depende de la fuente raiz; em del tamaño de fuente del contexto.
+ * color cambia texto; background cambia fondo; border dibuja bordes.
+ * var(--nombre) recupera una variable CSS. Las reglas posteriores pueden sobrescribir otras.
+ * @media aplica reglas solo si se cumple una condicion; @keyframes define etapas de una animacion.
+ */
+/*
+ * JZING demo - estilos exclusivos de la demostracion estatica.
+ * El resto del diseño viene sin cambios de los CSS del tema (base, layout, components, pages).
+ */
+
+/* ESTUDIO: Distingue las funciones simuladas mediante etiquetas y bordes. */
+/* Marcas de "simulado" ------------------------------------------------------- */
+.jz-badge--sim {
+	background: var(--c-surface);
+	color: var(--c-text);
+	border: 1.5px dashed var(--c-text-2);
+	cursor: help;
+}
+.jz-alert--sim {
+	background: var(--c-surface);
+	color: var(--c-text);
+	border: 1.5px dashed var(--c-line-strong);
+}
+.jz-alert--sim .jz-icon { color: var(--c-primary); }
+.jz-cta__sim { margin-top: .75rem !important; }
+.jz-cta .jz-badge--sim { background: transparent; color: var(--c-on-dark); border-color: var(--c-on-dark-2); }
+
+.jz-demo-banner a { color: inherit; font-weight: 600; text-decoration: underline; }
+.jz-demo-banner .jz-container { align-items: flex-start; }
+.jz-demo-banner .jz-icon { flex-shrink: 0; margin-top: .15rem; }
+/* ESTUDIO: Esta consulta adapta el estilo a la condicion indicada por @media. */
+@media (max-width: 39.99em) { .jz-demo-banner__long { display: none; } }
+
+/* La cabecera fija crea un contexto de apilamiento (sticky + z-index: 50): sin esto, la bandeja del
+   comparador (60) y el boton del asistente (70) quedarian encima del menu movil abierto. */
+body.jz-lock .jz-header { z-index: 95; }
+
+/* Botpress: conservamos el botón flotante propio de JZING. */
+.bpFab { display: none !important; }
+
+/* Los textos para lectores de pantalla (position: absolute) dentro de la tabla del comparador
+   escapaban del contenedor con scroll y ensanchaban la pagina en moviles. */
+.jz-compare-scroll { position: relative; }

@@ -1,0 +1,11 @@
+<dialog class="jz-dialog" data-report-dialog aria-labelledby="jz-report-title">
+    <form method="dialog" class="jz-dialog__form" data-report-form novalidate>
+        <h2 class="jz-dialog__title" id="jz-report-title">Reportar reseña</h2>
+        <fieldset class="jz-fieldset"><legend>Motivo <span class="jz-req">(obligatorio)</span></legend>
+            <label class="jz-radio"><input type="radio" name="motivo" value="ofensiva" required> <span>Es ofensiva o irrespetuosa</span></label><label class="jz-radio"><input type="radio" name="motivo" value="falsa" required> <span>Parece falsa o malintencionada</span></label><label class="jz-radio"><input type="radio" name="motivo" value="no_corresponde" required> <span>No corresponde a este curso o docente</span></label><label class="jz-radio"><input type="radio" name="motivo" value="datos_personales" required> <span>Incluye datos personales</span></label><label class="jz-radio"><input type="radio" name="motivo" value="otro" required> <span>Otro motivo</span></label>
+        </fieldset>
+        <div class="jz-field"><label for="jz-report-detail">Detalle (opcional)</label><textarea id="jz-report-detail" name="detalle" rows="3" maxlength="300"></textarea></div>
+        <p class="jz-form-error" data-report-error role="alert" hidden></p>
+        <div class="jz-dialog__actions"><button type="button" class="jz-btn jz-btn--tertiary" data-report-cancel>Cancelar</button><button type="submit" class="jz-btn jz-btn--primary" value="send">Enviar reporte</button></div>
+    </form>
+</dialog>

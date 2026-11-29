@@ -1,0 +1,29 @@
+<template id="pantalla-registrar">
+    <div class="jz-page-head">
+        <div class="jz-container jz-container--narrow">
+            <nav class="jz-breadcrumbs" aria-label="Ruta de navegacion">
+                <ol>
+                    <li><a href="#/">Inicio</a></li>
+                    <li><span aria-current="page">Crear cuenta</span></li>
+                </ol>
+            </nav>
+            <h1 class="jz-page-title">Crear cuenta</h1>
+            <p class="jz-lead">Registrate para guardar tu cuenta en este navegador.</p></div>
+    </div>
+    <div class="jz-container jz-container--narrow jz-page-body">
+        <section class="jz-panel jz-acceso" aria-labelledby="titulo-registro">
+            <h2 id="titulo-registro" class="jz-panel__title">Crea tu cuenta en JZING</h2>
+            <p class="jz-help">Tu cuenta se conserva en este navegador. Usa datos inventados: la contraseña de práctica se guarda sin cifrar en este navegador.</p>
+            <form data-formulario-registro data-volver="" method="post" autocomplete="off">
+                <div class="jz-field"><label for="nombre-registro">Nombre</label><input id="nombre-registro" type="text" required maxlength="80" placeholder="Tu nombre" autocomplete="off"></div>
+                <div class="jz-field"><label for="correo-registro">Correo electronico</label><input id="correo-registro" type="email" required maxlength="254" placeholder="usuario@jzing.test" autocomplete="off"></div>
+                <div class="jz-field"><label for="clave-registro">Contraseña</label><input id="clave-registro" type="password" required minlength="8" maxlength="128" autocomplete="new-password" aria-describedby="ayuda-clave">
+                    <p id="ayuda-clave" class="jz-help">Minimo 8 caracteres.</p></div>
+                <div class="jz-field"><label for="confirmar-registro">Confirmar contraseña</label><input id="confirmar-registro" type="password" required minlength="8" maxlength="128" autocomplete="new-password"></div>
+                <p class="jz-form-error" data-error-registro role="alert" hidden></p>
+                <button class="jz-btn jz-btn--primary jz-btn--block" type="submit">Crear cuenta</button>
+            </form>
+            <p class="jz-acceso__nota">Ya tienes una cuenta? <a href="#/ingresar" data-enlace-acceso>Iniciar sesion</a></p>
+        </section>
+    </div>
+</template>

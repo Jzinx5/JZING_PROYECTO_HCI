@@ -1,0 +1,31 @@
+<template id="pantalla-ingresar">
+    <div class="jz-page-head">
+        <div class="jz-container jz-container--narrow">
+            <nav class="jz-breadcrumbs" aria-label="Ruta de navegacion">
+                <ol>
+                    <li><a href="#/">Inicio</a></li>
+                    <li><span aria-current="page">Iniciar sesion</span></li>
+                </ol>
+            </nav>
+            <h1 class="jz-page-title">Iniciar sesion</h1>
+            <p class="jz-lead">Ingresa a tu cuenta para continuar.</p></div>
+    </div>
+    <div class="jz-container jz-container--narrow jz-page-body">
+        <section class="jz-panel jz-acceso" aria-labelledby="titulo-acceso">
+            <h2 id="titulo-acceso" class="jz-panel__title">Bienvenido a JZING</h2>
+            <form data-formulario-acceso data-volver="" method="post" autocomplete="off">
+                <div class="jz-field"><label for="correo-acceso">Correo electronico</label><input id="correo-acceso" type="email" required maxlength="254" autocomplete="off" placeholder="usuario@jzing.test"></div>
+                <div class="jz-field"><label for="clave-acceso">Contraseña</label><input id="clave-acceso" type="password" required maxlength="128" autocomplete="off" placeholder="Ingresa tu contraseña"></div>
+                <p class="jz-form-error" data-error-acceso role="alert" hidden></p>
+                <button class="jz-btn jz-btn--primary jz-btn--block" type="submit">Iniciar sesion</button>
+            </form>
+            <p class="jz-acceso__nota">No tienes una cuenta? <a href="#/registrar" data-enlace-registro>Crear cuenta</a></p>
+            <p class="jz-help">Cuenta local de practica. Usa un correo y una contraseña inventados. Las claves de práctica se guardan sin cifrar.</p>
+            <details class="jz-acceso__cuentas">
+                <summary>Cuentas de acceso de ejemplo</summary>
+                <p>Estudiante: <strong>estudiante@jzing.test</strong></p>
+                <p>Moderador: <strong>moderador@jzing.test</strong></p>
+                <p>Contraseña para ambas: <strong>Jzing2026</strong></p></details>
+        </section>
+    </div>
+</template>
