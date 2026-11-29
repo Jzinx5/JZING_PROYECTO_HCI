@@ -28,7 +28,6 @@ async function IniciarPagina() {
         ColocarIconos(document);
         InterfazUsuario.IniciarMenu();
         InterfazUsuario.IniciarAccesibilidad();
-        InterfazUsuario.IniciarAsistente();
         InterfazUsuario.ActualizarCuenta();
         NavegarPantalla();
     } catch (ErrorCarga) {
