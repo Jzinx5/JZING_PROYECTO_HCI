@@ -343,7 +343,7 @@ ${ ! Cantidad ? `<div data-compare-empty>${ ComponentesHtml.MensajeVacio( 'Tu co
 			${ ResultadosConsulta.cursos.length ? `<section class="jz-section--tight" aria-labelledby="jz-res-cursos"><h2 class="jz-subtitle" id="jz-res-cursos">${ ProyectoJzing.FormatearCantidad( ResultadosConsulta.cursos.length, 'curso', 'cursos' ) }</h2><div class="jz-grid jz-grid--3">${ ResultadosConsulta.cursos.map( ( CursoConsultado ) => ComponentesHtml.TarjetaCurso( CursoConsultado ) ).join( '' ) }</div></section>` : '' }
 			${ ResultadosConsulta.docentes.length ? `<section class="jz-section--tight" aria-labelledby="jz-res-docentes"><h2 class="jz-subtitle" id="jz-res-docentes">${ ProyectoJzing.FormatearCantidad( ResultadosConsulta.docentes.length, 'docente', 'docentes' ) }</h2><div class="jz-grid jz-grid--3">${ ResultadosConsulta.docentes.map( ( DocenteConsultado ) => ComponentesHtml.TarjetaDocente( DocenteConsultado ) ).join( '' ) }</div></section>` : '' }`;
 		}
-		return { title: 'Buscar - JZING', html: `${ Cabecera( [ Inicio, [ 'Buscar' ] ], TextoBusqueda ? `Resultados para ${ EscaparTexto( TextoBusqueda ) }` : 'Buscar cursos y docentes', '', false, ComponentesHtml.FormularioBusqueda( { id: 'jz-page-search', value: TextoBusqueda, size: 'lg', label: 'Escribe o dicta tu busqueda' } ) ) }<div class="jz-container jz-page-body">${ Cuerpo }</div>` };
+		return { title: 'Buscar - JZING', html: `${ Cabecera( [ Inicio, [ 'Buscar' ] ], TextoBusqueda ? `Resultados para ${ EscaparTexto( TextoBusqueda ) }` : 'Buscar cursos y docentes', '', false, ComponentesHtml.FormularioBusqueda( { id: 'jz-page-search', value: TextoBusqueda, size: 'lg', label: 'Escribe tu busqueda' } ) ) }<div class="jz-container jz-page-body">${ Cuerpo }</div>` };
 	};
 
 
