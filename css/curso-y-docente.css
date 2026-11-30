@@ -35,3 +35,7 @@
 .jz-perfil-ampliado h3 { margin-top: 1rem; }
 .jz-perfil-ampliado li { margin-bottom: .35rem; overflow-wrap: anywhere; }
 .jz-perfil-ampliado p { overflow-wrap: anywhere; }
+
+/* El perfil profesional permanece oculto hasta pulsar Ver perfil. */
+.jz-perfil-ampliado[hidden] { display: none !important; }
+.jz-perfil-ampliado { margin-bottom: var(--space-4); }
