@@ -7053,6 +7053,726 @@ window.DatosAcademicosJzing.reviews = [
         "util": 1,
         "comment": "Califica con criterios claros y publica las rubricas. Me hubiera gustado mas tiempo para resolver dudas. (Demo)",
         "date": "2023-08-01"
+    },
+    {
+        "id": 768,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            2,
+            4,
+            5,
+            4
+        ],
+        "respeta": 0,
+        "fechas": 0,
+        "vivo": 0,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Explicaciones claras y ejemplos prácticos.",
+        "date": "2026-11-10",
+        "simulada": true
+    },
+    {
+        "id": 769,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            3,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Criterios de evaluación claros y organizados.",
+        "date": "2026-11-11",
+        "simulada": true
+    },
+    {
+        "id": 770,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Actividades prácticas útiles para reforzar conceptos.",
+        "date": "2026-11-12",
+        "simulada": true
+    },
+    {
+        "id": 771,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            2,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Buena organización de los temas y materiales.",
+        "date": "2026-11-13",
+        "simulada": true
+    },
+    {
+        "id": 772,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            3,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 0,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Retroalimentación clara sobre los ejercicios.",
+        "date": "2026-11-14",
+        "simulada": true
+    },
+    {
+        "id": 773,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 0,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Clase dinámica con actividades variadas.",
+        "date": "2026-11-15",
+        "simulada": true
+    },
+    {
+        "id": 774,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            2,
+            4,
+            5,
+            4
+        ],
+        "respeta": 0,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Buen equilibrio entre teoría y práctica.",
+        "date": "2026-11-16",
+        "simulada": true
+    },
+    {
+        "id": 775,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            3,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Instrucciones comprensibles para los trabajos.",
+        "date": "2026-11-17",
+        "simulada": true
+    },
+    {
+        "id": 776,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 0,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Ejemplos que ayudan a comprender temas complejos.",
+        "date": "2026-11-18",
+        "simulada": true
+    },
+    {
+        "id": 777,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            2,
+            2
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Sería útil dedicar más tiempo a resolver dudas.",
+        "date": "2026-11-19",
+        "simulada": true
+    },
+    {
+        "id": 778,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            3,
+            2,
+            2,
+            5,
+            3,
+            3,
+            2
+        ],
+        "respeta": 1,
+        "fechas": 0,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Se podría distribuir mejor la carga de actividades.",
+        "date": "2026-11-20",
+        "simulada": true
+    },
+    {
+        "id": 779,
+        "docente": 577,
+        "course": 578,
+        "period": "2026-20",
+        "d": [
+            2,
+            2,
+            3,
+            4,
+            2,
+            3,
+            3
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Sería conveniente explicar los criterios de evaluación con mayor detalle.",
+        "date": "2026-11-21",
+        "simulada": true
+    },
+    {
+        "id": 780,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            2,
+            4,
+            5,
+            4
+        ],
+        "respeta": 0,
+        "fechas": 0,
+        "vivo": 0,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Explicaciones claras y ejemplos prácticos.",
+        "date": "2026-11-10",
+        "simulada": true
+    },
+    {
+        "id": 781,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            3,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Criterios de evaluación claros y organizados.",
+        "date": "2026-11-11",
+        "simulada": true
+    },
+    {
+        "id": 782,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Actividades prácticas útiles para reforzar conceptos.",
+        "date": "2026-11-12",
+        "simulada": true
+    },
+    {
+        "id": 783,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            2,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Buena organización de los temas y materiales.",
+        "date": "2026-11-13",
+        "simulada": true
+    },
+    {
+        "id": 784,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            3,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 0,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Retroalimentación clara sobre los ejercicios.",
+        "date": "2026-11-14",
+        "simulada": true
+    },
+    {
+        "id": 785,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            4,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 0,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Clase dinámica con actividades variadas.",
+        "date": "2026-11-15",
+        "simulada": true
+    },
+    {
+        "id": 786,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            2,
+            4,
+            5,
+            4
+        ],
+        "respeta": 0,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Buen equilibrio entre teoría y práctica.",
+        "date": "2026-11-16",
+        "simulada": true
+    },
+    {
+        "id": 787,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            5,
+            4,
+            5,
+            3,
+            5,
+            4,
+            5
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Instrucciones comprensibles para los trabajos.",
+        "date": "2026-11-17",
+        "simulada": true
+    },
+    {
+        "id": 788,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            4,
+            5,
+            4,
+            4,
+            4,
+            5,
+            4
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 0,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Ejemplos que ayudan a comprender temas complejos.",
+        "date": "2026-11-18",
+        "simulada": true
+    },
+    {
+        "id": 789,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            2,
+            3,
+            3,
+            4,
+            3,
+            2,
+            2
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "controles",
+            "laboratorios"
+        ],
+        "trabajo": "individual",
+        "teoria": 30,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 5,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Sería útil dedicar más tiempo a resolver dudas.",
+        "date": "2026-11-19",
+        "simulada": true
+    },
+    {
+        "id": 790,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            3,
+            2,
+            2,
+            5,
+            3,
+            3,
+            2
+        ],
+        "respeta": 1,
+        "fechas": 0,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "grupal",
+        "teoria": 40,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 6,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Se podría distribuir mejor la carga de actividades.",
+        "date": "2026-11-20",
+        "simulada": true
+    },
+    {
+        "id": 791,
+        "docente": 580,
+        "course": 528,
+        "period": "2026-20",
+        "d": [
+            2,
+            2,
+            3,
+            4,
+            2,
+            3,
+            3
+        ],
+        "respeta": 1,
+        "fechas": 1,
+        "vivo": 1,
+        "evals": [
+            "proyectos",
+            "examenes"
+        ],
+        "trabajo": "mixto",
+        "teoria": 50,
+        "carrera": "Ing. de Sistemas de Informacion",
+        "ciclo": 7,
+        "util": 0,
+        "comment": "Ejemplo ficticio de reseña (no es una valoración real): Sería conveniente explicar los criterios de evaluación con mayor detalle.",
+        "date": "2026-11-21",
+        "simulada": true
     }
 ];
 
