@@ -141,6 +141,26 @@
 
 	/* Perfil docente ------------------------------------------------------------------ */
 	// ESTUDIO: Perfil con dimensiones, cursos y reseñas filtrables.
+	// Mostrar información adicional únicamente en perfiles reales.
+	function MostrarPerfilAmpliado(Docente) {
+		if (!Docente.perfilReal) return '';
+		let ContenidoPerfil = '<section class="jz-panel jz-perfil-ampliado"><h2 class="jz-panel__title">Trayectoria académica y profesional</h2><p>Información profesional recopilada de fuentes públicas. Las reseñas de demostración no corresponden a este docente.</p>';
+		const Apartados = [ ['Formación académica', Docente.formacion], ['Especializaciones', Docente.especializaciones], ['Certificaciones', Docente.certificaciones], ['Experiencia profesional', Docente.experiencia], ['Habilidades', Docente.habilidades], ['Proyectos', Docente.proyectos], ['Investigaciones', Docente.investigaciones], ['Fuentes', Docente.fuentes] ];
+		for (const Apartado of Apartados) {
+			if (Apartado[1] && Apartado[1].length) {
+				ContenidoPerfil += '<h3>' + EscaparTexto(Apartado[0]) + '</h3><ul>';
+				for (const Dato of Apartado[1]) {
+					ContenidoPerfil += '<li>' + EscaparTexto(Dato) + '</li>';
+				}
+				ContenidoPerfil += '</ul>';
+			}
+		}
+		if (Docente.correo) ContenidoPerfil += '<p>Correo profesional: ' + EscaparTexto(Docente.correo) + '</p>';
+		if (Docente.web) ContenidoPerfil += '<p>Web: ' + EscaparTexto(Docente.web) + '</p>';
+		if (Docente.linkedin) ContenidoPerfil += '<p>LinkedIn: ' + EscaparTexto(Docente.linkedin) + '</p>';
+		return ContenidoPerfil + '</section>';
+	}
+
 	Pantallas.Docente = ( RutaPantalla ) => {
 		const Base = ProyectoJzing.ObtenerDocente( RutaPantalla.path[ 1 ] );
 		if ( ! Base ) {
@@ -179,7 +199,7 @@
 		return { title: `${ DocenteConsultado.name } - JZING`, html: `
 <div class="jz-page-head jz-page-head--profile"><div class="jz-container">${ ComponentesHtml.MigasNavegacion( [ Inicio, [ 'Docentes', '#/docentes' ], [ DocenteConsultado.name ] ] ) }
 	<div class="jz-profile">${ ComponentesHtml.CrearAvatar( DocenteConsultado.initials, 'lg' ) }
-		<div class="jz-profile__body"><div class="jz-card__badges">${ TieneDatos ? ComponentesHtml.IndicadorConfiabilidad( DocenteConsultado.rel, true ) : '' }${ ComponentesHtml.IndicadorApta( SeccionConsultada.apta_trabajo ) }${ ComponentesHtml.EtiquetaDemo() }</div>
+		<div class="jz-profile__body"><div class="jz-card__badges">${ TieneDatos ? ComponentesHtml.IndicadorConfiabilidad( DocenteConsultado.rel, true ) : '' }${ ComponentesHtml.IndicadorApta( SeccionConsultada.apta_trabajo ) }${ DocenteConsultado.perfilReal ? '' : ComponentesHtml.EtiquetaDemo() }</div>
 			<h1 class="jz-page-title">${ EscaparTexto( DocenteConsultado.name ) }</h1><p class="jz-profile__sub">${ EscaparTexto( [ DocenteConsultado.grado, DocenteConsultado.area ].filter( Boolean ).join( ' - ' ) ) }</p>
 			<dl class="jz-profile__stats"><div><dt>Reseñas</dt><dd class="jz-num">${ SeccionConsultada.count }</dd></div><div><dt>Recientes (2 ciclos)</dt><dd class="jz-num">${ SeccionConsultada.recent }</dd></div><div><dt>Cursos</dt><dd class="jz-num">${ DocenteConsultado.courses.length }</dd></div></dl>
 		</div>
@@ -191,6 +211,7 @@
 	${ DocenteConsultado.courses.length > 1 ? `<nav class="jz-tabs" aria-label="Ver evaluacion por curso"><ul role="list"><li><a href="#/${ EscaparTexto( CaminoRuta ) }" ${ ! IdCurso ? 'aria-current="page"' : '' }>Todos los cursos</a></li>${ DocenteConsultado.courses.map( ( CursoConsultado ) => `<li><a href="${ ProyectoJzing.ConstruirRuta( CaminoRuta, { curso: CursoConsultado.id } ) }" ${ CursoConsultado.id === IdCurso ? 'aria-current="page"' : '' }>${ EscaparTexto( CursoConsultado.title ) }</a></li>` ).join( '' ) }</ul></nav>` : '' }
 	<div class="jz-profile-grid">
 		<div class="jz-profile-grid__main">
+            ${ MostrarPerfilAmpliado(DocenteConsultado) }
 			<section class="jz-panel" aria-labelledby="jz-huella-title"><h2 class="jz-panel__title" id="jz-huella-title">Huella de enseñanza</h2>
 				<p class="jz-panel__sub">${ TituloCurso ? `Promedio de reseñas publicadas en ${ EscaparTexto( TituloCurso ) }.` : 'Promedio de reseñas publicadas en todos sus cursos.' } Toca una dimension para ver que significa.</p>
 				${ TieneDatos ? `${ ComponentesHtml.HuellaEnsenanza( SeccionConsultada ) }<p class="jz-panel__note">${ CrearIcono( 'info' ) } Escala del 1 al 5. En carga de trabajo, un valor alto indica mas carga. Con menos de 3 reseñas mostramos Datos insuficientes.</p>` : ComponentesHtml.MensajeVacio( 'Aun no hay reseñas publicadas', 'Cuando haya reseñas, veras aqui sus siete dimensiones.', ProyectoJzing.ConstruirRuta( 'publicar-resena', { docente: DocenteConsultado.id } ), 'Se el primero en reseñar', 'layers' ) }
