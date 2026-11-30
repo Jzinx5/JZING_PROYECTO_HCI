@@ -30,3 +30,8 @@
 
 
 
+
+/* Información profesional de los dos docentes reales */
+.jz-perfil-ampliado h3 { margin-top: 1rem; }
+.jz-perfil-ampliado li { margin-bottom: .35rem; overflow-wrap: anywhere; }
+.jz-perfil-ampliado p { overflow-wrap: anywhere; }
